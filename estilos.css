@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #F8F3E1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background:#E3DBBB;
+    padding: 50px;
+    border-radius: 50% 10% 50% 10% / 10% 50% 10% 50%;
+    width: 350px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #41431B;
+}
+p {
+    text-align: center;
+    font-weight: bold;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 2px 0;
+    border: 1px solid #AEB784;
+    border-radius: 6px;
+    box-sizing: border-box;  
+    font-size: 14px;
+    
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background:#41431B;
+    color: white;
+}
+button:hover {
+
+    background: #AEB784;
+    color: #41431B;
+}    
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background:#F8F3E1;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.hecha {
+    background:#26d313;
+    text-decoration: line-through;
+}
+
+.urgente {
+    background: #f60606;
+    border-left: 5px solid #41431B;
+}
+
+.acciones {
+    margin-top: 5px;
+}
+
+.acciones button {
+    width: auto;
+    margin-right: 5px;
+    padding: 5px;
+    font-size: 12px;
+    background: #AEB784;
+    color: #41431B;
+}
